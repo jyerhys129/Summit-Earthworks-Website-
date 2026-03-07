@@ -715,26 +715,51 @@ input:focus, select:focus, textarea:focus{
   .testimonials{grid-template-columns: 1fr;}
 }
 
-/* iPhone / mobile fix */
 @media (max-width: 768px) {
-  .hero {
-    padding-top: 160px; /* pushes hero down below header */
-  }
-
-  .hero__bg {
-    background-position: center 75%;
-  }
-
-  .header__inner {
-    padding: 16px 0;
+  /* Make top sections cleaner on phone */
+  .topbar__left .muted,
+  .dot {
+    display: none;
   }
 
   .topbar {
-    font-size: 12px;
+    padding: 8px 0;
+  }
+
+  .topbar__inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .topbar__right {
+    display: none; /* hides duplicate top call button on phone */
+  }
+
+  .header {
+    top: 58px; /* pushes header below topbar */
+  }
+
+  .header__inner {
+    padding: 14px 0;
+    align-items: center;
   }
 
   .nav {
+    margin-top: 0;
     gap: 10px;
+  }
+
+  .hero {
+    padding-top: 220px;
+  }
+
+  .hero__content {
+    padding-top: 10px;
+  }
+
+  .hero__bg {
+    background-position: center 72%;
   }
 }
 
