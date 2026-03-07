@@ -714,6 +714,30 @@ input:focus, select:focus, textarea:focus{
   .stats__right{grid-template-columns: 1fr;}
   .testimonials{grid-template-columns: 1fr;}
 }
+
+/* iPhone / mobile fix */
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 160px; /* pushes hero down below header */
+  }
+
+  .hero__bg {
+    background-position: center 75%;
+  }
+
+  .header__inner {
+    padding: 16px 0;
+  }
+
+  .topbar {
+    font-size: 12px;
+  }
+
+  .nav {
+    gap: 10px;
+  }
+}
+
 @media (max-width: 520px){
   .grid{grid-template-columns: 1fr}
   .gallery{grid-template-columns: 1fr}
