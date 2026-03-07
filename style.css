@@ -751,11 +751,11 @@ input:focus, select:focus, textarea:focus{
   }
 
   .hero {
-    padding-top: 240px;
+    padding-top: 120px;
   }
 
   .hero__content {
-    padding-top: 10px;
+    padding-top: 0;
   }
 
   .hero__bg {
